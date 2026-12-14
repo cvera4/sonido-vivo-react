@@ -368,4 +368,4 @@ En total son **84 casos en 18 archivos**, todos pasando en verde con `npm run te
 - **Repositorio Backend (Spring Boot):** **https://github.com/sebastiantf1-gh/sonidovivo-react-backend**
 - **URL Base API (EC2):** **http://34.232.163.85:8080/api**
 - **Swagger UI Backend (EC2):** **http://34.232.163.85:8080/api/swagger-ui.html**
-- **Video Demostración EFT:** `<PEGAR_ENLACE_DIRECTO_VIDEO_EFT>`
+- **Video Demostración EFT:** **https://drive.google.com/file/d/1NsTdt-j-d35m7FXR7r8FWSNlDKbMyvkH/view?usp=sharing**
